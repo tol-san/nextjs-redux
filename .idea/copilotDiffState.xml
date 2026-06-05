@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/store (snapshot).ts">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/store (snapshot).ts" />
+              <option name="originalContent" value="import { configureStore } from '@reduxjs/toolkit'&#10;import countReducer from '@/features/countSlice'&#10;&#10;export const makeStore = () =&gt; {&#10;    return configureStore({&#10;        reducer: {&#10;            count: countReducer,&#10;            cart: cart&#10;        }&#10;    })&#10;}&#10;&#10;// Infer the type of makeStore&#10;export type AppStore = ReturnType&lt;typeof makeStore&gt;&#10;// Infer the `RootState` and `AppDispatch` types from the store itself&#10;export type RootState = ReturnType&lt;AppStore['getState']&gt;&#10;export type AppDispatch = AppStore['dispatch']" />
+              <option name="updatedContent" value="import { configureStore } from '@reduxjs/toolkit'&#10;import countReducer from '@/features/countSlice'&#10;import cartReducer from '@/features/cartSlice'&#10;&#10;export const makeStore = () =&gt; {&#10;    return configureStore({&#10;            reducer: {&#10;                count: countReducer,&#10;                cart: cartReducer,&#10;            }&#10;    })&#10;}&#10;&#10;// Infer the type of makeStore&#10;export type AppStore = ReturnType&lt;typeof makeStore&gt;&#10;// Infer the `RootState` and `AppDispatch` types from the store itself&#10;export type RootState = ReturnType&lt;AppStore['getState']&gt;&#10;export type AppDispatch = AppStore['dispatch']" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
